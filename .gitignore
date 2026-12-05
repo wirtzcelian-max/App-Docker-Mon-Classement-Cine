@@ -1,0 +1,22 @@
+﻿# Variables d'environnement (contiennent des secrets)
+.env
+*/.env
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# DÃ©pendances Node
+node_modules/
+
+# Build frontend
+dist/
+build/
+
+# DonnÃ©es MySQL
+mysql/data/
+
+# DonnÃ©es d'export (peuvent contenir des infos utilisateurs)
+donnees.json
